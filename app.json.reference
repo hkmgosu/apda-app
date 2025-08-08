@@ -1,0 +1,62 @@
+{
+  "expo": {
+    "name": "Sindicato Inchalam",
+    "slug": "sindicato-inchalam-app",
+    "version": "1.0.3",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": ["./assets/*"],
+    "plugins": ["expo-dev-client"],
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "cl.inchalam.sindicato.oficial",
+      "permissions": ["INTERNET", "ACCESS_NETWORK_STATE"],
+      "allowBackup": false,
+      "jsEngine": "hermes",
+      "enableProguardInReleaseBuilds": false,
+      "enableHermes": true,
+      "minSdkVersion": 23,
+      "compileSdkVersion": 34,
+      "targetSdkVersion": 34,
+      "versionCode": 12
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "name": "Sindicato Inchalam",
+      "shortName": "Sindicato",
+      "lang": "es",
+      "scope": "/",
+      "startUrl": "/",
+      "display": "standalone",
+      "orientation": "portrait",
+      "themeColor": "#2563eb",
+      "backgroundColor": "#ffffff"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "917690a8-1f97-4c98-8c98-ca14bc32d7bb"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "cl.inchalam.sindicato.oficial",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "supportsTablet": true,
+      "buildNumber": "1.0.0"
+    },
+    "runtimeVersion": "1.0.0",
+    "updates": {
+      "url": "https://u.expo.dev/917690a8-1f97-4c98-8c98-ca14bc32d7bb"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "name": "sindicato-inchalam-app",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web",
+    "export": "expo export --output-dir dist",
+    "export:web": "npx expo export --platform web --output-dir dist",
+    "build": "expo build",
+    "lint": "eslint . --ext .js,.jsx,.ts,.tsx",
+    "prettier": "prettier --write .",
+    "prettier:check": "prettier --check .",
+    "eas:build": "eas build",
+    "eas:deploy": "eas deploy"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "~5.0.4",
+    "@react-navigation/native": "^7.1.14",
+    "@react-navigation/stack": "^7.4.2",
+    "expo": "53.0.20",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "react-native": "0.79.5",
+    "react-native-gesture-handler": "~2.24.0",
+    "react-native-safe-area-context": "^5.4.0",
+    "react-native-screens": "~4.11.1",
+    "react-native-vector-icons": "^10.2.0",
+    "react-native-web": "^0.20.0",
+    "react-native-webview": "13.13.5",
+    "expo-updates": "~0.28.17",
+    "expo-dev-client": "~5.2.4"
+  },
+  "devDependencies": {
+    "@expo/metro-config": "^0.20.17",
+    "@types/react": "~19.0.10",
+    "@types/react-native-vector-icons": "^6.4.18",
+    "husky": "^9.1.7",
+    "typescript": "~5.8.3"
+  },
+  "resolutions": {
+    "react-native-reanimated": "npm:noop@^1.0.0"
+  },
+  "private": true
+}
